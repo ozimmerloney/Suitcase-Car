@@ -1,9 +1,3 @@
-<img width="1034" height="717" alt="Screenshot 2026-11-27 at 9 26 12 PM" src="https://github.com/user-attachments/assets/87cfe100-1743-463c-b318-3aedbea2e994" />
-<img width="958" height="680" alt="Screenshot 2026-11-27 at 9 26 38 PM" src="https://github.com/user-attachments/assets/3070e3a0-ee1c-4a2a-bbf1-7b5e85e70768" />
-^screenshots of CAD
-<img width="910" height="558" alt="Screenshot 2026-11-27 at 9 27 08 PM" src="https://github.com/user-attachments/assets/1021f9da-eef4-47d9-8083-0e2342164cfd" />
-^screenshots of wiring
-
 
 # Suitcase-Car
 A modern version of the 1991 Mazda Suitcase Car
@@ -19,3 +13,9 @@ The Suitcase-Car starts has a 48v e-bike battery paired with a 48v, 1800w, 4500r
 
 # The steering system:
 The steering system comes, in part, from the youtuber "Bucket" my framing in CAD is different than his but the idea remains the same. Essentially you cut the scooter's steering into its most basic components This will allow you to disconnect the steering system when you want it to fold upwards for packing. Then weld metal to the steering of the scooter, as specified in cad, do not weld this metal to the subframe, instead make holes in the metal and connect it with bolts to the subframe, this will need to be unscrewed to fold up the suitcase. I will add pictures of this once my build is complete. Use 1/2in hex bolts and nuts, you should need around 6 of each.
+
+<img width="1034" height="717" alt="Screenshot 2026-11-27 at 9 26 12 PM" src="https://github.com/user-attachments/assets/87cfe100-1743-463c-b318-3aedbea2e994" />
+<img width="958" height="680" alt="Screenshot 2026-11-27 at 9 26 38 PM" src="https://github.com/user-attachments/assets/3070e3a0-ee1c-4a2a-bbf1-7b5e85e70768" />
+^screenshots of CAD
+<img width="910" height="558" alt="Screenshot 2026-11-27 at 9 27 08 PM" src="https://github.com/user-attachments/assets/1021f9da-eef4-47d9-8083-0e2342164cfd" />
+^screenshots of wiring
